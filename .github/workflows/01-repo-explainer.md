@@ -1,5 +1,5 @@
 ---
-description: Explains how the weather app is built. Level 1 of 10.
+description: Explains how the weather app is built.
 on: workflow_dispatch # manual trigger
 permissions:
   contents: read 
